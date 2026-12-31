@@ -13,10 +13,6 @@
   <img src="https://img.shields.io/badge/prod-probably%20fine-yellow?style=for-the-badge" />
 </p>
 
-<p align="center">
-  <a href="mailto:siddiq@oraclaim.com"><img src="https://img.shields.io/badge/email-replies%20in%203--5%20business%20years-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
 ---
 
 ### `$ whoami`
